@@ -1,0 +1,6 @@
+customtkinter
+numpy
+matplotlib
+reportlab
+pandas
+pillow
