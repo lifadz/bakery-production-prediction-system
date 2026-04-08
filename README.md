@@ -1,5 +1,16 @@
 # 🥐 Sariwangi Bakery Production Prediction System
 
+[![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)]()
+[![Fuzzy Logic](https://img.shields.io/badge/AI-Fuzzy%20Logic-purple)]()
+[![Method](https://img.shields.io/badge/method-Mamdani%20%26%20Tsukamoto-blueviolet)]()
+[![GUI](https://img.shields.io/badge/interface-Desktop%20App-lightgrey)]()
+[![Visualization](https://img.shields.io/badge/visualization-Matplotlib-orange)]()
+[![Data](https://img.shields.io/badge/data-Pandas-yellow)]()
+[![Export](https://img.shields.io/badge/export-PDF%20%26%20Excel-success)]()
+[![Status](https://img.shields.io/badge/status-active-brightgreen)]()
+
+---
+
 A desktop-based application that helps estimate daily bread production using **Fuzzy Logic (Mamdani and Tsukamoto methods)**, combined with an adaptive distribution system for each product type.
 
 This project simulates real-world decision making in a bakery environment, where production must consider multiple uncertain factors such as sales trends, remaining stock, and customer demand.
